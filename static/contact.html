@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact - EcoMiles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="video-background"></div>
+  <div class="video-overlay"></div>
+  <div class="particles" id="particles"></div>
+
+  <nav class="glass-navbar sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4">
+      <div class="flex justify-between items-center">
+        <a href="index.html" class="text-2xl font-bold text-emerald-300 holographic-text">🌱 EcoMiles</a>
+        <div class="flex space-x-6">
+          <a href="index.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">Home</a>
+          <a href="about.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">About</a>
+          <a href="features.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">Features</a>
+          <a href="gallery.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">Gallery</a>
+          <a href="contact.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">Contact</a>
+          <a href="login.html" class="neon-button px-4 py-2 rounded-full transition-all">Sign In</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mx-auto px-6 py-16 relative z-20">
+    <div class="text-center mb-16 animate-fade-in-up">
+      <h1 class="text-5xl font-bold text-white mb-6 holographic-text">💬 Get In Touch</h1>
+      <p class="text-xl text-emerald-100 max-w-3xl mx-auto">
+        Have questions, suggestions, or want to join our mission? We'd love to hear from you!
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+      <div class="glass-card p-8 rounded-2xl animate-slide-in-left">
+        <h2 class="text-2xl font-bold text-white mb-6">📝 Send us a Message</h2>
+        
+        <form class="space-y-6" onsubmit="handleSubmit(event)">
+          <div>
+            <label class="block text-emerald-100 mb-2">Name</label>
+            <input
+              type="text"
+              name="name"
+              required
+              class="w-full px-4 py-3 bg-white/10 border border-emerald-400/30 rounded-lg text-white placeholder-emerald-200 focus:outline-none focus:border-emerald-400 transition-colors"
+              placeholder="Your full name"
+            />
+          </div>
+          
+          <div>
+            <label class="block text-emerald-100 mb-2">Email</label>
+            <input
+              type="email"
+              name="email"
+              required
+              class="w-full px-4 py-3 bg-white/10 border border-emerald-400/30 rounded-lg text-white placeholder-emerald-200 focus:outline-none focus:border-emerald-400 transition-colors"
+              placeholder="your.email@example.com"
+            />
+          </div>
+          
+          <div>
+            <label class="block text-emerald-100 mb-2">Subject</label>
+            <select
+              name="subject"
+              required
+              class="w-full px-4 py-3 bg-white/10 border border-emerald-400/30 rounded-lg text-white focus:outline-none focus:border-emerald-400 transition-colors"
+            >
+              <option value="">Select a subject</option>
+              <option value="general">General Inquiry</option>
+              <option value="support">Technical Support</option>
+              <option value="partnership">Partnership</option>
+              <option value="feedback">Feedback</option>
+              <option value="bug">Bug Report</option>
+            </select>
+          </div>
+          
+          <div>
+            <label class="block text-emerald-100 mb-2">Message</label>
+            <textarea
+              name="message"
+              required
+              rows="5"
+              class="w-full px-4 py-3 bg-white/10 border border-emerald-400/30 rounded-lg text-white placeholder-emerald-200 focus:outline-none focus:border-emerald-400 transition-colors resize-none"
+              placeholder="Tell us how we can help you..."
+            ></textarea>
+          </div>
+          
+          <button
+            type="submit"
+            class="w-full neon-button py-3 rounded-lg font-semibold transition-all transform hover:scale-105"
+          >
+            🚀 Send Message
+          </button>
+        </form>
+      </div>
+
+      <div class="space-y-8 animate-slide-in-right">
+        <div class="glass-card p-8 rounded-2xl">
+          <h2 class="text-2xl font-bold text-white mb-6 holographic-text">📞 Contact Information</h2>
+          <div class="space-y-6">
+            <div class="flex items-start space-x-4 hover-lift">
+              <div class="text-3xl animate-bounce-slow">📧</div>
+              <div>
+                <h3 class="text-lg font-semibold text-white mb-1">Email Us</h3>
+                <p class="text-emerald-300 font-medium">hello@ecomiles.com</p>
+                <p class="text-emerald-100 text-sm">Send us an email anytime</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start space-x-4 hover-lift">
+              <div class="text-3xl animate-bounce-slow">📱</div>
+              <div>
+                <h3 class="text-lg font-semibold text-white mb-1">Call Us</h3>
+                <p class="text-emerald-300 font-medium">+1 (555) 123-4567</p>
+                <p class="text-emerald-100 text-sm">Mon-Fri, 9AM-6PM EST</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start space-x-4 hover-lift">
+              <div class="text-3xl animate-bounce-slow">📍</div>
+              <div>
+                <h3 class="text-lg font-semibold text-white mb-1">Visit Us</h3>
+                <p class="text-emerald-300 font-medium">123 Green Street, Eco City</p>
+                <p class="text-emerald-100 text-sm">Our sustainable office</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start space-x-4 hover-lift">
+              <div class="text-3xl animate-bounce-slow">💬</div>
+              <div>
+                <h3 class="text-lg font-semibold text-white mb-1">Live Chat</h3>
+                <p class="text-emerald-300 font-medium">Available 24/7</p>
+                <p class="text-emerald-100 text-sm">Instant support online</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card p-8 rounded-2xl">
+          <h2 class="text-2xl font-bold text-white mb-6 holographic-text">🌐 Follow Us</h2>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="flex items-center space-x-3 p-3 bg-white/10 rounded-lg hover-lift cursor-pointer">
+              <span class="text-2xl">🐦</span>
+              <div>
+                <p class="text-white font-medium">Twitter</p>
+                <p class="text-emerald-300 text-sm">@EcoMiles</p>
+              </div>
+            </div>
+            <div class="flex items-center space-x-3 p-3 bg-white/10 rounded-lg hover-lift cursor-pointer">
+              <span class="text-2xl">📘</span>
+              <div>
+                <p class="text-white font-medium">Facebook</p>
+                <p class="text-emerald-300 text-sm">/EcoMilesApp</p>
+              </div>
+            </div>
+            <div class="flex items-center space-x-3 p-3 bg-white/10 rounded-lg hover-lift cursor-pointer">
+              <span class="text-2xl">📷</span>
+              <div>
+                <p class="text-white font-medium">Instagram</p>
+                <p class="text-emerald-300 text-sm">@EcoMilesOfficial</p>
+              </div>
+            </div>
+            <div class="flex items-center space-x-3 p-3 bg-white/10 rounded-lg hover-lift cursor-pointer">
+              <span class="text-2xl">💼</span>
+              <div>
+                <p class="text-white font-medium">LinkedIn</p>
+                <p class="text-emerald-300 text-sm">/company/ecomiles</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="neon-card p-12 rounded-2xl mb-16 animate-fade-in-up">
+      <h2 class="text-3xl font-bold text-white mb-8 text-center holographic-text">❓ Frequently Asked Questions</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="space-y-6">
+          <div>
+            <h3 class="text-lg font-semibold text-white mb-2">How does the Green Score system work?</h3>
+            <p class="text-emerald-100">You earn points based on the sustainability of your transport choice. Walking gets the highest points, followed by cycling, public transit, and electric vehicles.</p>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-white mb-2">Is the app free to use?</h3>
+            <p class="text-emerald-100">Yes! EcoMiles is completely free. We believe sustainable transportation should be accessible to everyone.</p>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-white mb-2">How accurate is the CO₂ calculation?</h3>
+            <p class="text-emerald-100">Our calculations are based on EPA standards and real-world data. We continuously update our algorithms for maximum accuracy.</p>
+          </div>
+        </div>
+        <div class="space-y-6">
+          <div>
+            <h3 class="text-lg font-semibold text-white mb-2">Can I use the app offline?</h3>
+            <p class="text-emerald-100">Yes, you can log trips offline and they'll sync when you're back online. Some features like AQI data require internet connection.</p>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-white mb-2">How do I join community challenges?</h3>
+            <p class="text-emerald-100">Community challenges appear in your dashboard. Simply opt-in to participate and compete with other eco-conscious users!</p>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-white mb-2">Is my data secure?</h3>
+            <p class="text-emerald-100">Absolutely. We use industry-standard encryption and never share your personal data without your explicit consent.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="glass-card p-8 rounded-2xl mb-16 text-center animate-slide-in-left">
+      <h2 class="text-2xl font-bold text-white mb-6 holographic-text">🕒 Office Hours</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div>
+          <h3 class="text-lg font-semibold text-emerald-300 mb-2">Support Team</h3>
+          <p class="text-emerald-100">Monday - Friday</p>
+          <p class="text-white font-medium">9:00 AM - 6:00 PM EST</p>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-emerald-300 mb-2">Development Team</h3>
+          <p class="text-emerald-100">Monday - Friday</p>
+          <p class="text-white font-medium">10:00 AM - 7:00 PM EST</p>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-emerald-300 mb-2">Emergency Support</h3>
+          <p class="text-emerald-100">24/7 Available</p>
+          <p class="text-white font-medium">Critical issues only</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center animate-fade-in-up">
+      <h2 class="text-3xl font-bold text-white mb-6 holographic-text">🚀 Ready to Start Your Journey?</h2>
+      <p class="text-xl text-emerald-100 mb-8 max-w-2xl mx-auto">
+        Join thousands of users making a positive impact on the environment every day.
+      </p>
+      <div class="flex justify-center space-x-4">
+        <a href="signup.html" class="neon-button px-8 py-4 rounded-full font-semibold text-lg transition-all transform hover:scale-105">
+          🌱 Get Started Free
+        </a>
+        <a href="features.html" class="glass-button px-8 py-4 rounded-full font-semibold text-lg transition-all">
+          ✨ Explore Features
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    function handleSubmit(event) {
+      event.preventDefault();
+      
+      // Show success message
+      const form = event.target;
+      const successDiv = document.createElement('div');
+      successDiv.className = 'mb-6 p-4 bg-emerald-500/20 border border-emerald-400 rounded-lg text-emerald-100 animate-fade-in-up';
+      successDiv.textContent = 'Thank you for your message! We\'ll get back to you soon. 🌱';
+      
+      form.parentNode.insertBefore(successDiv, form);
+      form.reset();
+      
+      // Remove success message after 5 seconds
+      setTimeout(() => {
+        successDiv.remove();
+      }, 5000);
+    }
+  </script>
+</body>
+</html>

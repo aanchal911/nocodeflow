@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery - EcoMiles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="video-background"></div>
+  <div class="video-overlay"></div>
+  <div class="particles" id="particles"></div>
+
+  <nav class="glass-navbar sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4">
+      <div class="flex justify-between items-center">
+        <a href="index.html" class="text-2xl font-bold text-emerald-300 holographic-text">🌱 EcoMiles</a>
+        <div class="flex space-x-6">
+          <a href="index.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">Home</a>
+          <a href="about.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">About</a>
+          <a href="features.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">Features</a>
+          <a href="gallery.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">Gallery</a>
+          <a href="contact.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">Contact</a>
+          <a href="login.html" class="neon-button px-4 py-2 rounded-full transition-all">Sign In</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mx-auto px-6 py-16 relative z-20">
+    <div class="text-center mb-16 animate-fade-in-up">
+      <h1 class="text-5xl font-bold text-white mb-6 holographic-text">🎨 Gallery</h1>
+      <p class="text-xl text-emerald-100 max-w-3xl mx-auto">
+        Explore inspiring visuals of sustainable transportation and community achievements.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+      <div class="glass-card rounded-2xl overflow-hidden hover-lift animate-fade-in-up">
+        <div class="h-48 bg-gradient-to-br from-emerald-400 to-green-500 flex items-center justify-center relative overflow-hidden">
+          <div class="text-6xl animate-bounce-slow">🚌</div>
+          <div class="absolute inset-0 bg-black/20"></div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-emerald-300 text-sm font-medium">Transport</span>
+            <span class="text-emerald-300">📸</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Sustainable City Transport</h3>
+          <p class="text-emerald-100 text-sm">Modern electric buses and bike lanes creating cleaner cities</p>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl overflow-hidden hover-lift animate-fade-in-up animation-delay-200">
+        <div class="h-48 bg-gradient-to-br from-blue-400 to-emerald-500 flex items-center justify-center relative overflow-hidden">
+          <div class="text-6xl animate-bounce-slow">🚴♂️</div>
+          <div class="absolute inset-0 bg-black/20"></div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-emerald-300 text-sm font-medium">Cycling</span>
+            <span class="text-emerald-300">📸</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Green Commuting</h3>
+          <p class="text-emerald-100 text-sm">Cyclists enjoying eco-friendly transportation</p>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl overflow-hidden hover-lift animate-fade-in-up animation-delay-400">
+        <div class="h-48 bg-gradient-to-br from-purple-400 to-emerald-500 flex items-center justify-center relative overflow-hidden">
+          <div class="text-6xl animate-bounce-slow">⚡</div>
+          <div class="absolute inset-0 bg-black/20"></div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-emerald-300 text-sm font-medium">Electric</span>
+            <span class="text-emerald-300">📸</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Electric Vehicle Charging</h3>
+          <p class="text-emerald-100 text-sm">Clean energy powering the future of transportation</p>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl overflow-hidden hover-lift animate-fade-in-up animation-delay-500">
+        <div class="h-48 bg-gradient-to-br from-green-400 to-teal-500 flex items-center justify-center relative overflow-hidden">
+          <div class="text-6xl animate-bounce-slow">🚶♂️</div>
+          <div class="absolute inset-0 bg-black/20"></div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-emerald-300 text-sm font-medium">Walking</span>
+            <span class="text-emerald-300">📸</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Walking Paths</h3>
+          <p class="text-emerald-100 text-sm">Beautiful pedestrian walkways promoting healthy travel</p>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl overflow-hidden hover-lift animate-fade-in-up animation-delay-500">
+        <div class="h-48 bg-gradient-to-br from-indigo-400 to-emerald-500 flex items-center justify-center relative overflow-hidden">
+          <div class="text-6xl animate-bounce-slow">🚇</div>
+          <div class="absolute inset-0 bg-black/20"></div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-emerald-300 text-sm font-medium">Transit</span>
+            <span class="text-emerald-300">📸</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Public Transit Hub</h3>
+          <p class="text-emerald-100 text-sm">Efficient public transportation reducing carbon footprint</p>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl overflow-hidden hover-lift animate-fade-in-up animation-delay-500">
+        <div class="h-48 bg-gradient-to-br from-pink-400 to-emerald-500 flex items-center justify-center relative overflow-hidden">
+          <div class="text-6xl animate-bounce-slow">👥</div>
+          <div class="absolute inset-0 bg-black/20"></div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-emerald-300 text-sm font-medium">Community</span>
+            <span class="text-emerald-300">📸</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Eco-Friendly Journey</h3>
+          <p class="text-emerald-100 text-sm">Community members choosing sustainable travel options</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="neon-card p-12 rounded-2xl mb-16 animate-fade-in-up">
+      <h2 class="text-3xl font-bold text-white mb-8 text-center holographic-text">🏅 Community Achievements</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="glass-card p-6 text-center hover-lift animate-fade-in-up">
+          <div class="text-4xl mb-4 animate-pulse-glow">🏆</div>
+          <h3 class="text-lg font-semibold text-white mb-2">Carbon Neutral Champion</h3>
+          <div class="text-2xl font-bold text-emerald-300">2,450</div>
+          <div class="text-emerald-100 text-sm">users earned this</div>
+        </div>
+
+        <div class="glass-card p-6 text-center hover-lift animate-fade-in-up animation-delay-200">
+          <div class="text-4xl mb-4 animate-pulse-glow">🚴♂️</div>
+          <h3 class="text-lg font-semibold text-white mb-2">Cycling Enthusiast</h3>
+          <div class="text-2xl font-bold text-emerald-300">5,230</div>
+          <div class="text-emerald-100 text-sm">users earned this</div>
+        </div>
+
+        <div class="glass-card p-6 text-center hover-lift animate-fade-in-up animation-delay-400">
+          <div class="text-4xl mb-4 animate-pulse-glow">🌱</div>
+          <h3 class="text-lg font-semibold text-white mb-2">Green Commuter</h3>
+          <div class="text-2xl font-bold text-emerald-300">8,100</div>
+          <div class="text-emerald-100 text-sm">users earned this</div>
+        </div>
+
+        <div class="glass-card p-6 text-center hover-lift animate-fade-in-up animation-delay-500">
+          <div class="text-4xl mb-4 animate-pulse-glow">⚡</div>
+          <h3 class="text-lg font-semibold text-white mb-2">Electric Pioneer</h3>
+          <div class="text-2xl font-bold text-emerald-300">1,890</div>
+          <div class="text-emerald-100 text-sm">users earned this</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="glass-card p-12 rounded-2xl mb-16 animate-slide-in-left">
+      <h2 class="text-3xl font-bold text-white mb-8 text-center holographic-text">📊 Impact Visualization</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="relative w-32 h-32 mx-auto mb-4">
+            <div class="absolute inset-0 bg-gradient-to-br from-emerald-400 to-green-500 rounded-full animate-pulse-glow"></div>
+            <div class="absolute inset-2 bg-black/20 rounded-full flex items-center justify-center">
+              <span class="text-2xl font-bold text-white">85%</span>
+            </div>
+          </div>
+          <h3 class="text-xl font-semibold text-white mb-2">CO₂ Reduction</h3>
+          <p class="text-emerald-100">Average reduction per user</p>
+        </div>
+        <div class="text-center">
+          <div class="relative w-32 h-32 mx-auto mb-4">
+            <div class="absolute inset-0 bg-gradient-to-br from-blue-400 to-emerald-500 rounded-full animate-pulse-glow"></div>
+            <div class="absolute inset-2 bg-black/20 rounded-full flex items-center justify-center">
+              <span class="text-2xl font-bold text-white">92%</span>
+            </div>
+          </div>
+          <h3 class="text-xl font-semibold text-white mb-2">User Satisfaction</h3>
+          <p class="text-emerald-100">Happy with the app</p>
+        </div>
+        <div class="text-center">
+          <div class="relative w-32 h-32 mx-auto mb-4">
+            <div class="absolute inset-0 bg-gradient-to-br from-purple-400 to-emerald-500 rounded-full animate-pulse-glow"></div>
+            <div class="absolute inset-2 bg-black/20 rounded-full flex items-center justify-center">
+              <span class="text-2xl font-bold text-white">78%</span>
+            </div>
+          </div>
+          <h3 class="text-xl font-semibold text-white mb-2">Goal Achievement</h3>
+          <p class="text-emerald-100">Users reaching their goals</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+      <div class="glass-card p-8 rounded-2xl animate-slide-in-left hover-lift">
+        <div class="flex items-center mb-4">
+          <div class="w-12 h-12 bg-gradient-to-br from-emerald-400 to-green-500 rounded-full flex items-center justify-center text-xl animate-pulse-glow">👩</div>
+          <div class="ml-4">
+            <h3 class="text-lg font-semibold text-white">Sarah M.</h3>
+            <p class="text-emerald-300 text-sm">Daily Cyclist</p>
+          </div>
+        </div>
+        <p class="text-emerald-100 italic">"EcoMiles motivated me to cycle to work every day. I've saved 200kg of CO₂ in just 3 months!"</p>
+      </div>
+      <div class="glass-card p-8 rounded-2xl animate-slide-in-right hover-lift">
+        <div class="flex items-center mb-4">
+          <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-emerald-500 rounded-full flex items-center justify-center text-xl animate-pulse-glow">👨</div>
+          <div class="ml-4">
+            <h3 class="text-lg font-semibold text-white">Mike R.</h3>
+            <p class="text-emerald-300 text-sm">Public Transit User</p>
+          </div>
+        </div>
+        <p class="text-emerald-100 italic">"The app made me realize how much impact my daily choices have. Now I'm a green commuting champion!"</p>
+      </div>
+    </div>
+
+    <div class="text-center animate-fade-in-up">
+      <h2 class="text-3xl font-bold text-white mb-6 holographic-text">📸 Share Your Journey</h2>
+      <p class="text-xl text-emerald-100 mb-8 max-w-2xl mx-auto">
+        Join our community and share your sustainable travel achievements with the world.
+      </p>
+      <div class="flex justify-center space-x-4">
+        <a href="signup.html" class="neon-button px-8 py-4 rounded-full font-semibold text-lg transition-all transform hover:scale-105">
+          🌱 Start Your Journey
+        </a>
+        <a href="features.html" class="glass-button px-8 py-4 rounded-full font-semibold text-lg transition-all">
+          ✨ Explore Features
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

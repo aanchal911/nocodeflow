@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Features - EcoMiles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="video-background"></div>
+  <div class="video-overlay"></div>
+  <div class="particles" id="particles"></div>
+
+  <nav class="glass-navbar sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4">
+      <div class="flex justify-between items-center">
+        <a href="index.html" class="text-2xl font-bold text-emerald-300 holographic-text">🌱 EcoMiles</a>
+        <div class="flex space-x-6">
+          <a href="index.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">Home</a>
+          <a href="about.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">About</a>
+          <a href="features.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">Features</a>
+          <a href="gallery.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">Gallery</a>
+          <a href="contact.html" class="text-emerald-100 hover:text-emerald-300 transition-colors">Contact</a>
+          <a href="login.html" class="neon-button px-4 py-2 rounded-full transition-all">Sign In</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mx-auto px-6 py-16 relative z-20">
+    <div class="text-center mb-16 animate-fade-in-up">
+      <h1 class="text-5xl font-bold text-white mb-6 holographic-text">✨ Amazing Features</h1>
+      <p class="text-xl text-emerald-100 max-w-3xl mx-auto">
+        Discover powerful tools designed to make your sustainable journey rewarding and engaging.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+      <div class="glass-card p-8 rounded-2xl hover-lift animate-fade-in-up">
+        <div class="text-6xl mb-6 text-center animate-bounce-slow">🚶♂️</div>
+        <h3 class="text-2xl font-bold text-white mb-4 text-center">Trip Tracking</h3>
+        <p class="text-emerald-100 mb-6 text-center">Log your daily trips with different transport modes - walking, cycling, public transit, and electric vehicles.</p>
+        <ul class="space-y-2">
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Real-time GPS tracking
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Multiple transport modes
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Automatic trip detection
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Manual entry option
+          </li>
+        </ul>
+      </div>
+
+      <div class="glass-card p-8 rounded-2xl hover-lift animate-fade-in-up animation-delay-200">
+        <div class="text-6xl mb-6 text-center animate-bounce-slow">🏆</div>
+        <h3 class="text-2xl font-bold text-white mb-4 text-center">Green Score System</h3>
+        <p class="text-emerald-100 mb-6 text-center">Earn points for sustainable travel choices and compete with friends on the leaderboard.</p>
+        <ul class="space-y-2">
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Points-based scoring
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Weekly challenges
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Achievement badges
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Social leaderboards
+          </li>
+        </ul>
+      </div>
+
+      <div class="glass-card p-8 rounded-2xl hover-lift animate-fade-in-up animation-delay-400">
+        <div class="text-6xl mb-6 text-center animate-bounce-slow">📊</div>
+        <h3 class="text-2xl font-bold text-white mb-4 text-center">Impact Dashboard</h3>
+        <p class="text-emerald-100 mb-6 text-center">Visualize your environmental impact with beautiful charts and detailed analytics.</p>
+        <ul class="space-y-2">
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            CO₂ savings calculator
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Progress tracking
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Monthly reports
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Goal setting
+          </li>
+        </ul>
+      </div>
+
+      <div class="glass-card p-8 rounded-2xl hover-lift animate-fade-in-up animation-delay-500">
+        <div class="text-6xl mb-6 text-center animate-bounce-slow">🌍</div>
+        <h3 class="text-2xl font-bold text-white mb-4 text-center">AQI Integration</h3>
+        <p class="text-emerald-100 mb-6 text-center">Get real-time air quality information for your location and travel routes.</p>
+        <ul class="space-y-2">
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Live AQI data
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Route recommendations
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Health alerts
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Pollution mapping
+          </li>
+        </ul>
+      </div>
+
+      <div class="glass-card p-8 rounded-2xl hover-lift animate-fade-in-up animation-delay-500">
+        <div class="text-6xl mb-6 text-center animate-bounce-slow">📱</div>
+        <h3 class="text-2xl font-bold text-white mb-4 text-center">Social Sharing</h3>
+        <p class="text-emerald-100 mb-6 text-center">Share your achievements and inspire others to make sustainable choices.</p>
+        <ul class="space-y-2">
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Achievement certificates
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Social media integration
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Community challenges
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Impact stories
+          </li>
+        </ul>
+      </div>
+
+      <div class="glass-card p-8 rounded-2xl hover-lift animate-fade-in-up animation-delay-500">
+        <div class="text-6xl mb-6 text-center animate-bounce-slow">🎯</div>
+        <h3 class="text-2xl font-bold text-white mb-4 text-center">Smart Goals</h3>
+        <p class="text-emerald-100 mb-6 text-center">Set personalized sustainability goals and track your progress over time.</p>
+        <ul class="space-y-2">
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Custom goal setting
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Progress notifications
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Milestone rewards
+          </li>
+          <li class="flex items-center text-emerald-100">
+            <span class="text-emerald-300 mr-2">✓</span>
+            Adaptive targets
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="neon-card p-12 rounded-2xl mb-16 animate-fade-in-up">
+      <h2 class="text-3xl font-bold text-white mb-8 text-center holographic-text">🔄 How It Works</h2>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gradient-to-br from-emerald-400 to-green-500 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl font-bold text-white animate-pulse-glow">1</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Sign Up</h3>
+          <p class="text-emerald-100">Create your account and set your sustainability goals</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gradient-to-br from-emerald-400 to-green-500 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl font-bold text-white animate-pulse-glow">2</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Track Trips</h3>
+          <p class="text-emerald-100">Log your daily trips using our intuitive interface</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gradient-to-br from-emerald-400 to-green-500 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl font-bold text-white animate-pulse-glow">3</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Earn Points</h3>
+          <p class="text-emerald-100">Get rewarded for sustainable transportation choices</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gradient-to-br from-emerald-400 to-green-500 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl font-bold text-white animate-pulse-glow">4</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Make Impact</h3>
+          <p class="text-emerald-100">See your positive environmental impact grow</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="glass-card p-12 rounded-2xl mb-16 animate-slide-in-left">
+      <h2 class="text-3xl font-bold text-white mb-8 text-center holographic-text">🎯 Green Score System</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="text-center p-6 bg-white/10 rounded-xl">
+          <div class="text-4xl mb-3">🚶♂️</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Walking</h3>
+          <div class="text-2xl font-bold text-emerald-300">10 pts/km</div>
+        </div>
+        <div class="text-center p-6 bg-white/10 rounded-xl">
+          <div class="text-4xl mb-3">🚴♂️</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Cycling</h3>
+          <div class="text-2xl font-bold text-emerald-300">8 pts/km</div>
+        </div>
+        <div class="text-center p-6 bg-white/10 rounded-xl">
+          <div class="text-4xl mb-3">🚌</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Public Transit</h3>
+          <div class="text-2xl font-bold text-emerald-300">5 pts/km</div>
+        </div>
+        <div class="text-center p-6 bg-white/10 rounded-xl">
+          <div class="text-4xl mb-3">⚡</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Electric Vehicle</h3>
+          <div class="text-2xl font-bold text-emerald-300">3 pts/km</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center animate-fade-in-up">
+      <h2 class="text-3xl font-bold text-white mb-6 holographic-text">🚀 Ready to Start?</h2>
+      <p class="text-xl text-emerald-100 mb-8 max-w-2xl mx-auto">
+        Join thousands of users who are already making a positive impact on the environment.
+      </p>
+      <div class="flex justify-center space-x-4">
+        <a href="signup.html" class="neon-button px-8 py-4 rounded-full font-semibold text-lg transition-all transform hover:scale-105">
+          🌱 Get Started Free
+        </a>
+        <a href="about.html" class="glass-button px-8 py-4 rounded-full font-semibold text-lg transition-all">
+          📖 Learn More
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
