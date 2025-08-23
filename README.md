@@ -1,88 +1,151 @@
-# EcoMiles - Sustainable Travel Tracker
+🌍 EcoMiles - Sustainable Travel Tracker
 
-A full-stack MERN application that tracks and rewards users for sustainable travel choices, providing a personal "Green Score" and dashboard to visualize environmental impact.
+Deployed App: https://aanchal911.github.io/Ecomiles-project/
 
-## Features
+EcoMiles is a full-stack MERN application that encourages sustainable travel by tracking trips, rewarding eco-friendly choices, and providing insights into environmental impact. Users earn a personal Green Score, visualize CO₂ savings, and share their achievements.
 
-- **User Authentication**: Secure signup/login with JWT
-- **Trip Tracking**: Log trips with different transport modes (walk, cycle, transit, EV)
-- **Green Score System**: Points-based scoring system for sustainable travel
-- **Impact Dashboard**: Visualize progress with charts and statistics
-- **CO₂ Savings Calculator**: Track environmental impact
-- **AQI Integration**: Live air quality information
-- **Social Sharing**: Generate certificates for social media
-- **Responsive Design**: Works on desktop and mobile
 
-## Tech Stack
+---
 
-- **Frontend**: React, Tailwind CSS, Chart.js
-- **Backend**: Node.js, Express.js
-- **Database**: MongoDB
-- **Authentication**: JWT with bcrypt
+✨ Features
 
-## Quick Start
+🔐 User Authentication – Secure signup/login with JWT & bcrypt
 
-1. **Install dependencies**:
-   ```bash
-   npm run install-deps
-   ```
+🚶‍♀️ Trip Tracking – Log trips (walk, cycle, transit, EV) with distance
 
-2. **Setup MongoDB**:
-   - Install MongoDB locally or use MongoDB Atlas
-   - Update `MONGODB_URI` in `backend/.env`
+🌱 Green Score System – Earn points for sustainable travel
 
-3. **Configure environment**:
-   - Update `backend/.env` with your settings
-   - Set JWT_SECRET to a secure random string
+📊 Impact Dashboard – View charts and statistics with Chart.js
 
-4. **Run the application**:
-   ```bash
-   npm run dev
-   ```
+🌍 CO₂ Savings Calculator – Track personal environmental contribution
 
-5. **Access the app**:
-   - Frontend: http://localhost:3000
-   - Backend API: http://localhost:5000
+🏙️ AQI Integration – Get live Air Quality Index updates
 
-## API Endpoints
+📜 Social Sharing – Generate certificates for social media
 
-- `POST /api/auth/register` - Register new user
-- `POST /api/auth/login` - User login
-- `GET /api/users/:userId` - Get user profile
-- `GET /api/users/:userId/dashboard` - Get dashboard data
-- `POST /api/trips` - Log new trip
-- `GET /api/trips/:userId` - Get user trips
-- `GET /api/aqi` - Get AQI data
+📱 Responsive Design – Works smoothly on desktop & mobile
 
-## Green Score Calculation
 
-- Walking: 10 points per km
-- Cycling: 8 points per km
-- Public Transit: 5 points per km
-- Electric Vehicle: 3 points per km
 
-## Project Structure
+---
 
-```
+🛠️ Tech Stack
+
+Frontend: React, Tailwind CSS, Chart.js
+Backend: Node.js, Express.js
+Database: MongoDB
+Authentication: JWT + bcrypt
+
+
+---
+
+🚀 Quick Start (Local Setup)
+
+1. Clone the repository
+
+git clone https://github.com/aanchal911/Ecomiles-project.git
+cd Ecomiles-project
+
+
+2. Install dependencies
+
+npm run install-deps
+
+
+3. Setup MongoDB
+
+Install MongoDB locally or use MongoDB Atlas
+
+Add your MongoDB connection string in backend/.env as:
+
+MONGODB_URI=your_mongodb_connection
+
+
+
+4. Configure Environment Create a backend/.env file and add:
+
+MONGODB_URI=your_mongodb_connection
+JWT_SECRET=your_secure_secret
+
+
+5. Run the application
+
+npm run dev
+
+
+6. Access the app
+
+Frontend: http://localhost:3000
+
+Backend API: http://localhost:5000
+
+
+
+
+
+---
+
+📡 API Endpoints
+
+Method	Endpoint	Description
+
+POST	/api/auth/register	Register new user
+POST	/api/auth/login	Login user
+GET	/api/users/:userId	Get user profile
+GET	/api/users/:userId/dashboard	Get user dashboard data
+POST	/api/trips	Log a new trip
+GET	/api/trips/:userId	Get all trips for a user
+GET	/api/aqi	Get live AQI data
+
+
+
+---
+
+🟢 Green Score Calculation
+
+🚶 Walking: 10 points/km
+
+🚴 Cycling: 8 points/km
+
+🚌 Public Transit: 5 points/km
+
+🚗 Electric Vehicle: 3 points/km
+
+
+
+---
+
+📂 Project Structure
+
 ecomiles/
 ├── backend/
 │   ├── models/          # MongoDB schemas
-│   ├── routes/          # API routes
-│   ├── middleware/      # Authentication middleware
-│   └── server.js        # Express server
+│   ├── routes/          # Express API routes
+│   ├── middleware/      # JWT auth middleware
+│   └── server.js        # Backend entry point
 ├── frontend/
 │   ├── src/
-│   │   ├── components/  # React components
-│   │   ├── pages/       # Page components
-│   │   └── utils/       # API utilities
-│   └── public/
+│   │   ├── components/  # React reusable components
+│   │   ├── pages/       # Page-level components
+│   │   └── utils/       # API utility functions
+│   └── public/          # Static assets
 └── README.md
-```
 
-## Contributing
 
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Push to the branch
-5. Create a Pull Request
+---
+
+🤝 Contributing
+
+1. Fork this repo
+
+
+2. Create a feature branch (git checkout -b feature-name)
+
+
+3. Commit changes (git commit -m "Add new feature")
+
+
+4. Push branch (git push origin feature-name)
+
+
+5. Open a Pull Request
