@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - EcoMiles</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-emerald-900 via-green-800 to-teal-900 min-h-screen">
+  <!-- Navigation -->
+  <nav class="glass-nav fixed w-full top-0 z-50 px-6 py-4">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <span class="text-2xl">🌱</span>
+        <span class="text-xl font-bold text-white">EcoMiles</span>
+      </div>
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="dashboard.html" class="text-emerald-300 font-semibold">Dashboard</a>
+        <a href="index.html" class="text-white hover:text-emerald-300 transition-colors">Home</a>
+        <button onclick="logout()" class="glass-button px-4 py-2 rounded-lg">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="pt-20 px-6">
+    <!-- Welcome Section -->
+    <section class="py-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex items-center justify-between mb-8">
+          <div>
+            <h1 class="text-4xl font-bold text-white mb-2">Welcome back! 🌟</h1>
+            <p class="text-emerald-200">Track your sustainable journey</p>
+          </div>
+          <button onclick="showAddTripModal()" class="neon-button px-6 py-3 rounded-full">+ Add Trip</button>
+        </div>
+
+        <!-- Stats Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+          <div class="glass-card p-6 rounded-xl text-center">
+            <div class="text-3xl font-bold text-emerald-300 mb-2" id="totalPoints">0</div>
+            <div class="text-emerald-100">Green Points</div>
+          </div>
+          <div class="glass-card p-6 rounded-xl text-center">
+            <div class="text-3xl font-bold text-emerald-300 mb-2" id="totalTrips">0</div>
+            <div class="text-emerald-100">Total Trips</div>
+          </div>
+          <div class="glass-card p-6 rounded-xl text-center">
+            <div class="text-3xl font-bold text-emerald-300 mb-2" id="co2Saved">0</div>
+            <div class="text-emerald-100">CO₂ Saved (kg)</div>
+          </div>
+          <div class="glass-card p-6 rounded-xl text-center">
+            <div class="text-3xl font-bold text-emerald-300 mb-2" id="currentAQI">--</div>
+            <div class="text-emerald-100">Current AQI</div>
+          </div>
+        </div>
+
+        <!-- Main Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- Trip Chart -->
+          <div class="glass-card p-6 rounded-xl">
+            <h3 class="text-xl font-bold text-white mb-4">Weekly Progress</h3>
+            <canvas id="tripChart" width="400" height="200"></canvas>
+          </div>
+
+          <!-- Transport Mode Chart -->
+          <div class="glass-card p-6 rounded-xl">
+            <h3 class="text-xl font-bold text-white mb-4">Transport Modes</h3>
+            <canvas id="modeChart" width="400" height="200"></canvas>
+          </div>
+
+          <!-- Recent Trips -->
+          <div class="glass-card p-6 rounded-xl">
+            <h3 class="text-xl font-bold text-white mb-4">Recent Trips</h3>
+            <div id="recentTrips" class="space-y-3">
+              <!-- Trips will be loaded here -->
+            </div>
+          </div>
+
+          <!-- Map & AQI -->
+          <div class="glass-card p-6 rounded-xl">
+            <h3 class="text-xl font-bold text-white mb-4">Delhi Map & AQI</h3>
+            <div class="mb-4">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224346.48129308136!2d77.04417!3d28.527554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x52c2b7494e204dce!2sNew%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1699000000000!5m2!1sen!2sin"
+                width="100%" 
+                height="200" 
+                style="border:0; border-radius: 8px;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+            <div id="aqiData" class="space-y-2">
+              <div class="flex justify-between items-center">
+                <span class="text-emerald-100">Location:</span>
+                <span class="text-white" id="location">Delhi, India</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-emerald-100">AQI:</span>
+                <span class="text-white" id="aqiValue">Loading...</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-emerald-100">Quality:</span>
+                <span class="text-white" id="aqiStatus">Loading...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Add Trip Modal -->
+  <div id="addTripModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm hidden z-50">
+    <div class="flex items-center justify-center min-h-screen p-4">
+      <div class="glass-card p-8 rounded-2xl max-w-md w-full">
+        <h3 class="text-2xl font-bold text-white mb-6">Add New Trip</h3>
+        <form id="addTripForm" class="space-y-4">
+          <div>
+            <label class="block text-emerald-100 mb-2">Transport Mode</label>
+            <select name="mode" class="w-full p-3 rounded-lg bg-white/10 text-white border border-emerald-500/30">
+              <option value="walking">🚶 Walking</option>
+              <option value="cycling">🚴 Cycling</option>
+              <option value="transit">🚌 Public Transit</option>
+              <option value="ev">⚡ Electric Vehicle</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-emerald-100 mb-2">Distance (km)</label>
+            <input type="number" name="distance" step="0.1" min="0.1" class="w-full p-3 rounded-lg bg-white/10 text-white border border-emerald-500/30" required>
+          </div>
+          <div>
+            <label class="block text-emerald-100 mb-2">From</label>
+            <input type="text" name="from" class="w-full p-3 rounded-lg bg-white/10 text-white border border-emerald-500/30" required>
+          </div>
+          <div>
+            <label class="block text-emerald-100 mb-2">To</label>
+            <input type="text" name="to" class="w-full p-3 rounded-lg bg-white/10 text-white border border-emerald-500/30" required>
+          </div>
+          <div class="flex gap-4 pt-4">
+            <button type="submit" class="neon-button px-6 py-3 rounded-lg flex-1">Add Trip</button>
+            <button type="button" onclick="hideAddTripModal()" class="glass-button px-6 py-3 rounded-lg">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
